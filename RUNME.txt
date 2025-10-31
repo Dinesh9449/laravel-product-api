@@ -1,0 +1,16 @@
+Laravel Product API skeleton (no vendor).
+
+Next steps after downloading:
+1. Install PHP (8.1+), Composer, and a MySQL or PostgreSQL server.
+2. In the project folder run:
+   composer install
+   cp .env.example .env
+   php artisan key:generate
+   # update DB credentials in .env
+   php artisan migrate
+   php artisan serve
+
+Notes:
+- This package intentionally does NOT include vendor/ (run composer install to pull framework).
+- The API routes are under /api/v1/products
+- Example: GET /api/v1/products

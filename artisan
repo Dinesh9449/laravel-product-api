@@ -1,0 +1,5 @@
+#!/usr/bin/env php
+<?php
+// Minimal artisan stub. After composer install this will be replaced by the framework's artisan.
+echo "This is a skeleton artisan stub. Run 'composer install' to install Laravel framework.\n";
+exit(0);
